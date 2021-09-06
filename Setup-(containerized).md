@@ -5,7 +5,7 @@ To install JIM in a containerized way, some sort of container management tool is
 The setup process is pretty straight forward. To launch JIM using docker, simply run
 
 ```sh
-docker run --rm -d --init --cap-add=SYS_ADMIN --name=jim -e ROOM_NAME=YourJitsiRoom ghcr.io/p-fruck/jim/jim
+docker run --rm -d --init --cap-add=SYS_ADMIN --name=jim -e ROOM_NAME=<YourJitsiRoom> ghcr.io/p-fruck/jim/jim
 ```
 or, if using podman,
 ```sh
