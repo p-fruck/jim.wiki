@@ -22,7 +22,7 @@ By doing this, all node dependencies are installed on the system.
 
 To complete the installation, further system packages are required by the chromium headless browser. A list of required packages for Debian/Ubuntu and Fedora/CentOS based systems can be found in the [puppeteer troubleshooting guide](https://github.com/puppeteer/puppeteer/blob/main/docs/troubleshooting.md#chrome-headless-doesnt-launch-on-unix).
 
-> Note: When installing on Debian 11, the dependency `libappindicator3-1` can simply be left out, the requirements are fullfilled either way
+> Note: When installing on Debian 11, the dependency `libappindicator3-1` can simply be left out, the requirements are fulfilled either way
 
 For every other system, e.g. Windows, MacOS or any Unix-like operating system not covered by the puppeteer guide I can and will not provide further installation instructions. Try to install the chromium browser in a 'normal' way without sandboxing, e.g. without flatpak or snap, which should install the required packages on your system.
 
